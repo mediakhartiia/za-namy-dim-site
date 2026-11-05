@@ -71,6 +71,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #F3F1EC;outline-offset:3p
 .dawn .ttl-i{filter:url(#boil) brightness(0)}
 .rq-t{color:#07090D;align-self:center}.rq{text-align:start;outline:none;border-bottom:1px solid rgba(7,9,13,.16)}.rq-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-top:1px solid rgba(7,9,13,.16)}.rq-l{margin:0 0 4px;font-size:12px;line-height:1.3;color:#3A414A;text-transform:uppercase}.rq-v{margin:0;font-size:16px;line-height:1.35;color:#07090D;overflow-wrap:anywhere}.cp{flex:none;min-width:132px;min-height:44px;padding:0 14px;border:1px solid rgba(7,9,13,.45);border-radius:2px;background:transparent;color:#07090D;font:600 13px/1 'Inter Tight',sans-serif;text-transform:uppercase;letter-spacing:0;cursor:pointer}.cp:focus-visible,.rq-t:focus-visible{outline:2px solid #07090D;outline-offset:2px}
 .pt{transition:background-color .2s ease}@media (hover:hover){.pt:hover{background:rgba(243,241,236,.08)!important}.pt:hover .chev:not(.dn){transform:translateY(-2px)}.pt:hover .chev.dn{transform:rotate(180deg) translateY(-2px)}}.pt:focus-visible{outline:2px solid #F3F1EC;outline-offset:-2px}
+.ppanel{background:#0A0D12;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(243,241,236,.16);border-bottom:0;padding:16px 16px 0}.rqlink{display:flex;width:100%;justify-content:space-between;min-height:48px;margin-top:14px;border-top:1px solid rgba(243,241,236,.16);font-size:13px;transition:color .2s ease}@media (hover:hover){.rqlink:hover{color:#FFFFFF}.rqlink:hover span:last-child{translate:3px 0}}.rqlink span:last-child{transition:translate .2s ease}
 .chev{transition:transform .25s ease}.chev.dn{transform:rotate(180deg)}
 .pill{opacity:0;visibility:hidden;translate:0 10px;transition:opacity .35s ease,translate .35s ease,visibility 0s linear .35s}
 .pill.on{opacity:1;visibility:visible;translate:0 0;transition:opacity .35s ease,translate .35s ease,visibility 0s}
@@ -308,14 +309,13 @@ button:focus-visible,a:focus-visible{outline:2px solid #F3F1EC;outline-offset:3p
 
 <div class="" data-tpl-class="pill {{pillCls}}" style="position:fixed;left:20px;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:40">
 <x-if data-if="pillOpen">
-<div style="margin-bottom:6px;background:rgba(10,13,18,.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(243,241,236,.16);padding:16px;display:flex;flex-direction:column;gap:6px">
-<p class="k num" style="font-size:30px"><span data-h="amtText"></span></p>
-<p class="num" style="margin:0;font-size:13px;line-height:1.45;color:#B9BEC5">із 20 000 000 ₴</p>
-<button class="tlink" type="button" data-on="goReq" style="grid-column:1/-1;justify-content:flex-start;margin-top:4px;border-top:1px solid rgba(243,241,236,.16);padding-top:4px">Переказ за реквізитами →</button>
+<div class="ppanel">
+<div style="display:flex;flex-direction:column;gap:6px"><p class="lbl" style="font-size:12px">Зібрано донатами</p><p class="k num" style="font-size:30px"><span data-h="amtText"></span></p><p class="num" style="margin:0;font-size:13px;line-height:1.4;color:#B9BEC5">із 20 000 000 ₴ · <span data-h="pctText"></span></p></div>
+<button class="tlink rqlink" type="button" data-on="goReq"><span>Переказ за реквізитами</span><span aria-hidden="true">→</span></button>
 </div>
 </x-if>
 <div style="background:rgba(10,13,18,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(243,241,236,.16);display:flex;align-items:stretch;padding:6px;gap:6px">
-<button class="pt" type="button" data-on="togglePill" aria-expanded="" data-tpl-aria-expanded="{{pillOpenStr}}" title="Деталі збору" style="border-radius:2px;flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;background:none;border:0;color:#F3F1EC;padding:0 8px;cursor:pointer;font-family:inherit;text-align:start;min-height:44px">
+<button class="pt" type="button" data-on="togglePill" aria-expanded="" data-tpl-aria-expanded="{{pillOpenStr}}" style="border-radius:2px;flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;background:none;border:0;color:#F3F1EC;padding:0 8px;cursor:pointer;font-family:inherit;text-align:start;min-height:44px">
 <span class="num" style="display:flex;justify-content:space-between;gap:8px;font-size:13px;white-space:nowrap"><span style="font-weight:600;display:inline-flex;align-items:center;gap:6px"><span data-h="pctText"></span><svg class="" data-tpl-class="chev {{chevCls}}" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10" style="flex:none"><path d="M1.5 6.5 5 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span><span style="color:#9BA3AD">із 20 млн ₴</span></span>
 <span class="bar" style="display:block;height:3px"><span style="" data-tpl-style="display:block;height:100%;background:#F3F1EC;width:{{barW}}"></span></span>
 </button>
