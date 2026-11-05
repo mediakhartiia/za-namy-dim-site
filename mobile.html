@@ -26,10 +26,10 @@ a{color:#F3F1EC}
 .ph{outline:1px solid rgba(255,255,255,.1);outline-offset:-1px}
 .skip{position:absolute;left:16px;top:-80px;z-index:60;background:#F3F1EC;color:#07090D;padding:12px 16px;font-weight:600}
 .skip:focus{top:16px}
-.hdr{background:rgba(7,9,13,0);border-bottom:1px solid rgba(243,241,236,0);padding-top:16px;transition-property:background-color,border-color,backdrop-filter,padding-top;transition-duration:300ms;transition-timing-function:ease-out}
+.hdr{background:rgba(7,9,13,0);border-bottom:1px solid rgba(243,241,236,0);padding-top:16px;transition-property:opacity,translate,visibility;transition-duration:300ms;transition-timing-function:ease-out}
 .hdr-logos{height:48px;overflow:hidden;transition:height .3s ease-out,opacity .3s ease-out}
-.hdr.solid .hdr-logos{height:0;opacity:0}
-.hdr.solid{padding-top:0;background:rgba(7,9,13,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(243,241,236,.12)}
+.hdr.solid{animation:none;opacity:0;visibility:hidden;translate:0 -100%}
+
 .dawn img{filter:brightness(0)}
 .lt .lbl{color:#15181C}.lt .bar{background:rgba(7,9,13,.14)}.lt .bar>div{background:#07090D}
 .lt .ghost{color:#07090D;border-color:rgba(7,9,13,.45)}.lt .btn{background:#07090D;color:#F3F1EC}
@@ -84,12 +84,6 @@ button:focus-visible,a:focus-visible{outline:2px solid #F3F1EC;outline-offset:3p
 <span aria-hidden="true" style="width:1px;height:22px;background:rgba(243,241,236,.6)"></span>
 <img src="a/prev-khartiia-white.svg" alt="Корпус «Хартія»" style="height:20px;width:auto">
 </div>
-<nav aria-label="Розділи" style="display:flex;justify-content:space-between;gap:12px;overflow-x:auto;padding:0 16px;scrollbar-width:none;white-space:nowrap">
-<a class="navlink" href="#about" style="display:inline-flex;align-items:center;min-height:44px;font-size:14px">Про проєкт</a>
-<a class="navlink" href="#gear" style="display:inline-flex;align-items:center;min-height:44px;font-size:14px">Засоби</a>
-<a class="navlink" href="#naftogaz" style="display:inline-flex;align-items:center;min-height:44px;font-size:14px">Партнери</a>
-<a class="navlink" href="#hromady" style="display:inline-flex;align-items:center;min-height:44px;font-size:14px">Громади</a>
-</nav>
 </header>
 
 <main id="main">
@@ -287,8 +281,8 @@ button:focus-visible,a:focus-visible{outline:2px solid #F3F1EC;outline-offset:3p
 </div>
 </section>
 
-<section id="final" class="lt" style="background:linear-gradient(180deg,#E2E0D6 0%,#ECEAE2 100%);color:#07090D;box-sizing:border-box;min-height:min(100svh,860px);display:flex;flex-direction:column">
-<div class="wrap" style="width:100%;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:24px;padding-top:112px;padding-bottom:40px">
+<section id="final" class="lt" style="background:linear-gradient(180deg,#E2E0D6 0%,#ECEAE2 100%);color:#07090D;box-sizing:border-box;display:flex;flex-direction:column">
+<div class="wrap" style="width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px;padding-top:72px;padding-bottom:56px">
 <div class="foot" style="display:flex;align-items:center;gap:12px"><img src="a/prev-naftogaz-white.png" class="mono" alt="Нафтогаз" style="height:24px;width:auto;display:block"><span aria-hidden="true" style="width:1px;height:24px;background:rgba(7,9,13,.5)"></span><img src="a/prev-khartiia-white.svg" class="mono" alt="Корпус «Хартія»" style="height:22px;width:auto;display:block"></div>
 <h2 class="dawn" style="margin:0;width:100%" aria-label="За нами дім"><span class="" data-tpl-class="ttl wait {{finalCls}}" style="position:relative;display:block;width:100%;aspect-ratio:2195/552"><span class="ttl-c" style="position:absolute;left:0.000%;top:14.855%;width:7.927%;height:83.696%;--d:0.40s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-1.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:7.973%;top:14.674%;width:10.114%;height:83.877%;--d:0.54s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-2.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:21.731%;top:14.674%;width:9.977%;height:83.696%;--d:0.68s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-3.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:32.118%;top:14.674%;width:10.114%;height:83.696%;--d:0.82s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-4.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:42.642%;top:14.674%;width:12.665%;height:83.696%;--d:0.96s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-5.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:55.900%;top:14.674%;width:9.977%;height:83.877%;--d:1.10s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-6.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:71.116%;top:0.000%;width:10.888%;height:97.101%;--d:1.90s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-7.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:82.460%;top:14.855%;width:4.237%;height:83.514%;--d:1.24s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-8.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span><span class="ttl-c" style="position:absolute;left:87.289%;top:13.406%;width:12.711%;height:86.594%;--d:1.38s"><span style="position:absolute;inset:-30% -10% 0 -10%;overflow:hidden"><img class="ttl-i" src="a/zanamydim-9.png" alt="" aria-hidden="true" style="position:absolute;left:8.333%;right:8.333%;bottom:0;width:83.333%;height:76.923%"></span></span></span></h2>
 <p style="margin:0;font-size:14px;line-height:1.4;text-transform:uppercase;letter-spacing:0;text-wrap:balance">Захищаємо фронт, бо за нами дім</p>
@@ -307,7 +301,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #F3F1EC;outline-offset:3p
 
 </main>
 
-<div class="" data-tpl-class="pill {{pillCls}}" style="position:fixed;left:12px;right:12px;bottom:12px;z-index:40">
+<div class="" data-tpl-class="pill {{pillCls}}" style="position:fixed;left:20px;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:40">
 <x-if data-if="pillOpen">
 <div style="margin-bottom:6px;background:rgba(10,13,18,.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(243,241,236,.16);padding:16px;display:flex;flex-direction:column;gap:6px">
 <p class="k num" style="font-size:30px"><span data-h="amtText"></span></p>
